@@ -29,7 +29,7 @@
     "commander": "^15.0.0",
     "json5": "^2.2.3",
     "node-fetch": "^3.3.2",
-    "semver": "^7.8.4"
+    "semver": "^7.8.6"
   },
   "publishConfig": {
     "access": "public"
